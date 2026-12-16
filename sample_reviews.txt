@@ -1,0 +1,1201 @@
+label	text
+negative	My friend and I thought the camera was poor.
+positive	The camera was a pleasure to use.
+negative	I found the course quite useless.
+positive	After a week, the headphones still seems amazing.
+negative	The app was terrible.
+positive	The movie was better than I expected.
+positive	I found the app worth the money.
+negative	For the price, the course is a pain to use.
+negative	I found the camera worse than I expected.
+negative	For the price, the meal is terrible.
+positive	I found the camera excellent.
+positive	I found the laptop a pleasure to use.
+positive	I found the laptop better than I expected.
+positive	After a week, the bus service still seems worth the money.
+positive	My friend and I thought the book was comfortable.
+negative	After a week, the delivery still seems uncomfortable.
+positive	I found the book really useful.
+negative	My friend and I thought the movie was a waste of money.
+negative	I found the phone worse than I expected.
+negative	The bus service was a waste of money.
+positive	Honestly, this camera is really useful.
+positive	After a week, the headphones still seems excellent.
+positive	After a week, the book still seems really useful.
+negative	For the price, the book is a pain to use.
+positive	Honestly, this movie is amazing.
+negative	The movie was a pain to use.
+negative	Honestly, this course is unreliable.
+negative	I found the phone very bad.
+negative	The laptop was disappointing.
+negative	Honestly, this hotel room is very bad.
+positive	The bus service was impressive.
+negative	Honestly, this delivery is a pain to use.
+positive	My friend and I thought the book was very good.
+positive	Honestly, this camera is impressive.
+positive	The course was impressive.
+negative	My friend and I thought the hotel room was unreliable.
+positive	After a week, the camera still seems reliable.
+positive	For the price, the headphones is amazing.
+negative	The camera was quite useless.
+negative	My friend and I thought the camera was very bad.
+negative	I found the headphones a pain to use.
+negative	For the price, the meal is disappointing.
+negative	The book was poor.
+negative	The bus service was disappointing.
+negative	For the price, the camera is unreliable.
+negative	I found the phone unreliable.
+negative	After a week, the delivery still seems disappointing.
+positive	Honestly, this hotel room is reliable.
+negative	I found the movie terrible.
+negative	I found the phone a pain to use.
+negative	For the price, the camera is terrible.
+negative	Honestly, this course is disappointing.
+positive	I found the book worth the money.
+negative	I found the camera a waste of money.
+negative	For the price, the bus service is disappointing.
+positive	Honestly, this app is better than I expected.
+negative	My friend and I thought the movie was a pain to use.
+positive	For the price, the bus service is really useful.
+negative	The hotel room was a waste of money.
+positive	Honestly, this course is impressive.
+negative	The phone was terrible.
+positive	For the price, the bus service is reliable.
+positive	My friend and I thought the delivery was impressive.
+negative	After a week, the bus service still seems uncomfortable.
+negative	I found the meal quite useless.
+positive	For the price, the movie is better than I expected.
+positive	After a week, the movie still seems a pleasure to use.
+positive	Honestly, this meal is a pleasure to use.
+positive	After a week, the book still seems worth the money.
+negative	After a week, the laptop still seems a pain to use.
+positive	My friend and I thought the headphones was better than I expected.
+positive	My friend and I thought the phone was worth the money.
+positive	Honestly, this app is very good.
+negative	For the price, the laptop is poor.
+negative	The meal was quite useless.
+negative	After a week, the headphones still seems terrible.
+negative	I found the app a waste of money.
+negative	For the price, the camera is worse than I expected.
+positive	Honestly, this movie is a pleasure to use.
+positive	The app was a pleasure to use.
+positive	For the price, the bus service is worth the money.
+negative	Honestly, this book is disappointing.
+negative	After a week, the headphones still seems very bad.
+positive	Honestly, this course is comfortable.
+positive	After a week, the course still seems very good.
+negative	The book was worse than I expected.
+positive	Honestly, this meal is really useful.
+negative	Honestly, this app is disappointing.
+positive	I found the hotel room really useful.
+positive	For the price, the hotel room is better than I expected.
+negative	Honestly, this headphones is disappointing.
+positive	I found the meal better than I expected.
+negative	After a week, the phone still seems very bad.
+negative	My friend and I thought the hotel room was terrible.
+negative	The movie was uncomfortable.
+negative	The phone was a pain to use.
+positive	Honestly, this meal is impressive.
+positive	My friend and I thought the delivery was a pleasure to use.
+positive	The phone was worth the money.
+positive	I found the movie a pleasure to use.
+negative	I found the bus service unreliable.
+positive	After a week, the book still seems very good.
+positive	After a week, the headphones still seems reliable.
+negative	My friend and I thought the meal was quite useless.
+negative	I found the camera unreliable.
+positive	For the price, the laptop is reliable.
+positive	My friend and I thought the movie was comfortable.
+negative	The app was quite useless.
+negative	For the price, the phone is unreliable.
+positive	The headphones was reliable.
+negative	After a week, the hotel room still seems poor.
+positive	I found the course comfortable.
+positive	After a week, the app still seems reliable.
+positive	The book was reliable.
+negative	The book was a pain to use.
+negative	After a week, the movie still seems poor.
+positive	The meal was worth the money.
+negative	After a week, the movie still seems worse than I expected.
+negative	After a week, the book still seems a waste of money.
+negative	The camera was disappointing.
+negative	The laptop was very bad.
+negative	After a week, the hotel room still seems unreliable.
+positive	Honestly, this phone is a pleasure to use.
+negative	After a week, the laptop still seems disappointing.
+positive	Honestly, this bus service is a pleasure to use.
+positive	The delivery was worth the money.
+negative	After a week, the app still seems quite useless.
+negative	The app was a waste of money.
+positive	The hotel room was really useful.
+positive	For the price, the app is really useful.
+negative	I found the book terrible.
+positive	After a week, the phone still seems reliable.
+positive	For the price, the camera is better than I expected.
+negative	Honestly, this movie is disappointing.
+negative	For the price, the app is uncomfortable.
+positive	Honestly, this laptop is really useful.
+positive	After a week, the app still seems worth the money.
+positive	For the price, the book is reliable.
+positive	The camera was really useful.
+positive	For the price, the course is excellent.
+positive	For the price, the book is a pleasure to use.
+negative	The delivery was a pain to use.
+negative	Honestly, this course is very bad.
+positive	For the price, the camera is comfortable.
+positive	My friend and I thought the movie was worth the money.
+positive	After a week, the phone still seems comfortable.
+negative	Honestly, this camera is unreliable.
+positive	I found the hotel room very good.
+positive	My friend and I thought the laptop was very good.
+positive	I found the app a pleasure to use.
+positive	The laptop was impressive.
+negative	My friend and I thought the book was quite useless.
+positive	After a week, the laptop still seems excellent.
+negative	The movie was very bad.
+positive	The laptop was very good.
+negative	For the price, the course is very bad.
+positive	My friend and I thought the headphones was impressive.
+negative	I found the phone poor.
+negative	For the price, the hotel room is uncomfortable.
+positive	I found the meal very good.
+negative	After a week, the laptop still seems uncomfortable.
+positive	The headphones was really useful.
+positive	For the price, the app is very good.
+positive	For the price, the meal is impressive.
+positive	I found the meal comfortable.
+negative	For the price, the laptop is unreliable.
+positive	My friend and I thought the laptop was excellent.
+positive	Honestly, this camera is reliable.
+positive	The movie was very good.
+negative	The hotel room was quite useless.
+positive	My friend and I thought the course was excellent.
+positive	For the price, the meal is really useful.
+positive	For the price, the headphones is a pleasure to use.
+positive	For the price, the app is better than I expected.
+positive	For the price, the phone is excellent.
+positive	My friend and I thought the headphones was reliable.
+negative	After a week, the hotel room still seems terrible.
+negative	The course was a waste of money.
+positive	My friend and I thought the meal was very good.
+negative	My friend and I thought the hotel room was quite useless.
+negative	I found the app uncomfortable.
+positive	I found the hotel room comfortable.
+positive	I found the movie worth the money.
+negative	For the price, the book is disappointing.
+negative	My friend and I thought the course was a waste of money.
+positive	After a week, the movie still seems comfortable.
+negative	I found the bus service disappointing.
+positive	I found the meal amazing.
+negative	The camera was a pain to use.
+positive	I found the delivery very good.
+positive	My friend and I thought the movie was amazing.
+negative	The movie was a waste of money.
+negative	The course was quite useless.
+negative	My friend and I thought the meal was terrible.
+positive	The delivery was impressive.
+negative	My friend and I thought the hotel room was a pain to use.
+positive	I found the movie really useful.
+positive	The book was excellent.
+positive	The bus service was comfortable.
+negative	My friend and I thought the headphones was uncomfortable.
+positive	For the price, the app is reliable.
+negative	My friend and I thought the phone was worse than I expected.
+negative	My friend and I thought the phone was a waste of money.
+negative	My friend and I thought the book was unreliable.
+negative	After a week, the meal still seems very bad.
+negative	For the price, the meal is a waste of money.
+positive	My friend and I thought the course was a pleasure to use.
+negative	After a week, the meal still seems uncomfortable.
+negative	I found the book quite useless.
+positive	Honestly, this book is comfortable.
+positive	The book was worth the money.
+negative	I found the movie a waste of money.
+positive	I found the bus service very good.
+positive	I found the app very good.
+negative	I found the movie uncomfortable.
+positive	I found the course reliable.
+positive	After a week, the book still seems excellent.
+positive	Honestly, this laptop is a pleasure to use.
+negative	The delivery was quite useless.
+positive	My friend and I thought the hotel room was impressive.
+negative	After a week, the course still seems quite useless.
+positive	I found the book amazing.
+negative	After a week, the camera still seems quite useless.
+positive	For the price, the bus service is better than I expected.
+positive	My friend and I thought the meal was reliable.
+negative	I found the laptop a pain to use.
+negative	I found the hotel room unreliable.
+positive	The bus service was a pleasure to use.
+negative	The headphones was unreliable.
+positive	The headphones was a pleasure to use.
+positive	The headphones was better than I expected.
+positive	After a week, the camera still seems amazing.
+positive	After a week, the camera still seems really useful.
+positive	Honestly, this book is really useful.
+negative	After a week, the laptop still seems poor.
+negative	The movie was poor.
+negative	After a week, the book still seems worse than I expected.
+negative	Honestly, this meal is very bad.
+negative	I found the hotel room uncomfortable.
+negative	My friend and I thought the phone was terrible.
+positive	I found the meal excellent.
+positive	I found the laptop worth the money.
+positive	After a week, the bus service still seems impressive.
+negative	My friend and I thought the meal was disappointing.
+positive	I found the camera amazing.
+negative	Honestly, this bus service is unreliable.
+negative	After a week, the hotel room still seems very bad.
+negative	My friend and I thought the hotel room was worse than I expected.
+negative	I found the hotel room disappointing.
+negative	My friend and I thought the meal was worse than I expected.
+positive	My friend and I thought the course was very good.
+negative	I found the headphones unreliable.
+positive	I found the app amazing.
+positive	Honestly, this laptop is comfortable.
+negative	For the price, the hotel room is worse than I expected.
+positive	For the price, the movie is comfortable.
+negative	I found the app worse than I expected.
+positive	I found the bus service better than I expected.
+positive	After a week, the hotel room still seems excellent.
+positive	After a week, the laptop still seems comfortable.
+negative	Honestly, this phone is unreliable.
+positive	For the price, the phone is worth the money.
+negative	After a week, the book still seems quite useless.
+positive	For the price, the meal is very good.
+negative	The phone was very bad.
+positive	For the price, the meal is reliable.
+positive	I found the course better than I expected.
+positive	For the price, the app is amazing.
+negative	For the price, the delivery is uncomfortable.
+positive	I found the course really useful.
+positive	After a week, the meal still seems impressive.
+negative	After a week, the course still seems poor.
+negative	After a week, the app still seems worse than I expected.
+positive	I found the headphones really useful.
+positive	The meal was amazing.
+positive	Honestly, this delivery is amazing.
+positive	For the price, the laptop is better than I expected.
+positive	Honestly, this course is reliable.
+negative	For the price, the laptop is quite useless.
+negative	Honestly, this phone is a pain to use.
+negative	The camera was a waste of money.
+positive	The hotel room was amazing.
+negative	Honestly, this camera is worse than I expected.
+positive	For the price, the movie is impressive.
+negative	I found the hotel room poor.
+positive	I found the camera better than I expected.
+positive	For the price, the headphones is very good.
+negative	The delivery was unreliable.
+negative	My friend and I thought the book was uncomfortable.
+negative	For the price, the phone is quite useless.
+positive	For the price, the bus service is excellent.
+negative	I found the bus service uncomfortable.
+positive	The laptop was better than I expected.
+negative	I found the bus service very bad.
+positive	Honestly, this bus service is impressive.
+positive	My friend and I thought the book was worth the money.
+negative	The course was worse than I expected.
+negative	Honestly, this delivery is uncomfortable.
+negative	My friend and I thought the book was worse than I expected.
+positive	The delivery was a pleasure to use.
+positive	After a week, the book still seems a pleasure to use.
+negative	The hotel room was uncomfortable.
+negative	The headphones was worse than I expected.
+positive	The app was impressive.
+negative	I found the movie a pain to use.
+positive	After a week, the hotel room still seems reliable.
+negative	After a week, the phone still seems uncomfortable.
+negative	I found the headphones poor.
+negative	My friend and I thought the course was terrible.
+negative	My friend and I thought the delivery was poor.
+negative	I found the phone quite useless.
+positive	Honestly, this delivery is comfortable.
+negative	My friend and I thought the bus service was very bad.
+positive	For the price, the hotel room is excellent.
+negative	After a week, the meal still seems unreliable.
+positive	For the price, the laptop is comfortable.
+negative	My friend and I thought the phone was unreliable.
+negative	I found the course unreliable.
+negative	After a week, the movie still seems disappointing.
+negative	I found the laptop poor.
+negative	After a week, the camera still seems a waste of money.
+negative	Honestly, this meal is uncomfortable.
+positive	Honestly, this bus service is better than I expected.
+negative	I found the laptop a waste of money.
+negative	My friend and I thought the movie was terrible.
+negative	My friend and I thought the delivery was worse than I expected.
+negative	I found the camera quite useless.
+positive	For the price, the camera is amazing.
+positive	Honestly, this phone is worth the money.
+negative	Honestly, this app is a pain to use.
+positive	The bus service was reliable.
+negative	The meal was poor.
+negative	For the price, the bus service is very bad.
+negative	For the price, the bus service is worse than I expected.
+negative	Honestly, this meal is unreliable.
+negative	For the price, the course is a waste of money.
+positive	For the price, the laptop is really useful.
+positive	For the price, the laptop is excellent.
+positive	After a week, the book still seems better than I expected.
+negative	For the price, the headphones is uncomfortable.
+negative	I found the movie quite useless.
+negative	Honestly, this meal is a pain to use.
+positive	After a week, the app still seems really useful.
+positive	The meal was reliable.
+positive	For the price, the headphones is reliable.
+positive	I found the movie comfortable.
+negative	I found the camera poor.
+negative	After a week, the laptop still seems quite useless.
+positive	I found the phone impressive.
+negative	Honestly, this movie is very bad.
+negative	The laptop was a pain to use.
+positive	After a week, the phone still seems amazing.
+negative	I found the laptop disappointing.
+negative	I found the laptop very bad.
+negative	I found the delivery a pain to use.
+negative	Honestly, this camera is poor.
+positive	After a week, the movie still seems amazing.
+positive	After a week, the bus service still seems reliable.
+positive	After a week, the hotel room still seems better than I expected.
+positive	Honestly, this book is very good.
+negative	For the price, the meal is a pain to use.
+negative	After a week, the book still seems very bad.
+negative	The app was unreliable.
+positive	After a week, the bus service still seems really useful.
+negative	My friend and I thought the camera was unreliable.
+positive	Honestly, this bus service is excellent.
+negative	After a week, the delivery still seems very bad.
+negative	The bus service was poor.
+negative	The bus service was uncomfortable.
+positive	I found the course very good.
+negative	My friend and I thought the laptop was a pain to use.
+negative	My friend and I thought the headphones was poor.
+positive	Honestly, this headphones is better than I expected.
+negative	My friend and I thought the camera was worse than I expected.
+positive	My friend and I thought the hotel room was very good.
+positive	After a week, the course still seems better than I expected.
+positive	The camera was impressive.
+negative	Honestly, this app is uncomfortable.
+positive	Honestly, this course is amazing.
+negative	Honestly, this hotel room is quite useless.
+negative	After a week, the delivery still seems a waste of money.
+positive	Honestly, this phone is amazing.
+negative	The meal was worse than I expected.
+negative	My friend and I thought the course was disappointing.
+positive	For the price, the phone is reliable.
+positive	I found the bus service a pleasure to use.
+negative	My friend and I thought the headphones was a pain to use.
+positive	My friend and I thought the app was very good.
+negative	For the price, the app is worse than I expected.
+negative	The movie was disappointing.
+negative	After a week, the movie still seems very bad.
+positive	Honestly, this book is better than I expected.
+positive	Honestly, this movie is really useful.
+positive	My friend and I thought the bus service was very good.
+positive	The book was really useful.
+positive	My friend and I thought the movie was excellent.
+positive	The bus service was very good.
+positive	After a week, the meal still seems really useful.
+positive	The camera was worth the money.
+negative	My friend and I thought the book was a waste of money.
+negative	For the price, the delivery is unreliable.
+positive	For the price, the delivery is excellent.
+positive	My friend and I thought the app was impressive.
+positive	I found the book a pleasure to use.
+positive	Honestly, this bus service is reliable.
+negative	For the price, the delivery is poor.
+negative	Honestly, this camera is disappointing.
+negative	The meal was uncomfortable.
+negative	After a week, the course still seems a pain to use.
+negative	For the price, the delivery is a waste of money.
+positive	I found the course worth the money.
+positive	I found the hotel room amazing.
+positive	My friend and I thought the book was impressive.
+negative	After a week, the hotel room still seems quite useless.
+negative	I found the camera terrible.
+positive	For the price, the course is comfortable.
+negative	Honestly, this book is quite useless.
+positive	After a week, the movie still seems really useful.
+negative	After a week, the course still seems worse than I expected.
+positive	After a week, the book still seems comfortable.
+negative	I found the book a pain to use.
+positive	After a week, the phone still seems worth the money.
+positive	My friend and I thought the delivery was really useful.
+positive	After a week, the delivery still seems impressive.
+positive	For the price, the movie is really useful.
+positive	For the price, the camera is very good.
+positive	Honestly, this laptop is excellent.
+positive	The headphones was worth the money.
+negative	I found the app terrible.
+negative	After a week, the camera still seems uncomfortable.
+positive	The course was very good.
+negative	Honestly, this app is very bad.
+positive	My friend and I thought the meal was better than I expected.
+positive	Honestly, this app is really useful.
+positive	Honestly, this meal is comfortable.
+positive	Honestly, this movie is reliable.
+negative	My friend and I thought the delivery was uncomfortable.
+positive	After a week, the meal still seems better than I expected.
+positive	After a week, the phone still seems better than I expected.
+negative	After a week, the book still seems terrible.
+negative	The delivery was disappointing.
+positive	My friend and I thought the headphones was amazing.
+positive	For the price, the course is a pleasure to use.
+positive	The meal was a pleasure to use.
+negative	I found the movie poor.
+positive	My friend and I thought the phone was impressive.
+negative	After a week, the movie still seems quite useless.
+positive	After a week, the phone still seems a pleasure to use.
+negative	For the price, the hotel room is a waste of money.
+positive	Honestly, this camera is a pleasure to use.
+negative	Honestly, this bus service is quite useless.
+negative	For the price, the camera is poor.
+negative	For the price, the headphones is disappointing.
+negative	I found the hotel room terrible.
+negative	I found the book a waste of money.
+positive	I found the course amazing.
+negative	For the price, the laptop is terrible.
+positive	The book was very good.
+negative	For the price, the phone is very bad.
+negative	My friend and I thought the movie was uncomfortable.
+positive	My friend and I thought the movie was better than I expected.
+negative	I found the movie unreliable.
+negative	Honestly, this book is unreliable.
+negative	After a week, the phone still seems terrible.
+negative	My friend and I thought the delivery was very bad.
+positive	Honestly, this meal is excellent.
+negative	After a week, the app still seems terrible.
+negative	After a week, the laptop still seems terrible.
+negative	The book was quite useless.
+negative	The camera was uncomfortable.
+negative	Honestly, this delivery is quite useless.
+negative	Honestly, this movie is a pain to use.
+positive	My friend and I thought the delivery was reliable.
+positive	For the price, the hotel room is amazing.
+positive	For the price, the phone is amazing.
+positive	The meal was impressive.
+positive	My friend and I thought the app was comfortable.
+negative	The camera was unreliable.
+positive	I found the delivery amazing.
+positive	The hotel room was a pleasure to use.
+positive	For the price, the camera is really useful.
+positive	After a week, the movie still seems excellent.
+negative	The app was disappointing.
+negative	After a week, the camera still seems terrible.
+negative	After a week, the headphones still seems a waste of money.
+negative	My friend and I thought the laptop was unreliable.
+positive	After a week, the delivery still seems worth the money.
+negative	The bus service was a pain to use.
+negative	After a week, the course still seems a waste of money.
+positive	The delivery was excellent.
+positive	For the price, the laptop is a pleasure to use.
+positive	Honestly, this hotel room is impressive.
+positive	The delivery was better than I expected.
+positive	Honestly, this app is worth the money.
+positive	After a week, the delivery still seems really useful.
+positive	My friend and I thought the course was amazing.
+negative	I found the phone disappointing.
+negative	My friend and I thought the app was worse than I expected.
+positive	Honestly, this camera is excellent.
+negative	For the price, the meal is quite useless.
+negative	My friend and I thought the bus service was a waste of money.
+negative	Honestly, this meal is a waste of money.
+positive	After a week, the movie still seems better than I expected.
+positive	For the price, the camera is excellent.
+negative	The book was a waste of money.
+positive	After a week, the course still seems really useful.
+positive	I found the camera reliable.
+negative	My friend and I thought the book was terrible.
+positive	The app was better than I expected.
+positive	For the price, the bus service is very good.
+positive	After a week, the headphones still seems impressive.
+positive	The bus service was amazing.
+negative	For the price, the delivery is terrible.
+negative	For the price, the movie is quite useless.
+positive	My friend and I thought the movie was impressive.
+negative	My friend and I thought the phone was poor.
+negative	For the price, the meal is uncomfortable.
+positive	I found the delivery reliable.
+negative	For the price, the delivery is very bad.
+positive	I found the app reliable.
+positive	I found the delivery worth the money.
+positive	My friend and I thought the bus service was a pleasure to use.
+negative	My friend and I thought the camera was a waste of money.
+positive	My friend and I thought the laptop was reliable.
+positive	My friend and I thought the phone was reliable.
+negative	The course was uncomfortable.
+negative	Honestly, this headphones is a waste of money.
+negative	My friend and I thought the hotel room was very bad.
+negative	I found the laptop uncomfortable.
+positive	Honestly, this phone is better than I expected.
+positive	I found the app better than I expected.
+negative	I found the delivery worse than I expected.
+positive	After a week, the app still seems excellent.
+negative	For the price, the course is poor.
+positive	My friend and I thought the phone was a pleasure to use.
+positive	I found the hotel room impressive.
+negative	Honestly, this app is worse than I expected.
+negative	My friend and I thought the laptop was terrible.
+negative	Honestly, this bus service is worse than I expected.
+negative	My friend and I thought the movie was disappointing.
+positive	The laptop was reliable.
+negative	Honestly, this bus service is a waste of money.
+positive	Honestly, this laptop is very good.
+positive	The headphones was excellent.
+positive	For the price, the app is excellent.
+negative	My friend and I thought the course was poor.
+negative	After a week, the camera still seems very bad.
+positive	The phone was comfortable.
+negative	Honestly, this hotel room is uncomfortable.
+positive	The movie was reliable.
+negative	Honestly, this delivery is a waste of money.
+positive	For the price, the laptop is worth the money.
+negative	After a week, the camera still seems unreliable.
+positive	For the price, the camera is a pleasure to use.
+negative	The camera was very bad.
+positive	The camera was comfortable.
+negative	I found the meal poor.
+positive	After a week, the course still seems comfortable.
+positive	For the price, the meal is better than I expected.
+negative	For the price, the hotel room is disappointing.
+positive	I found the delivery really useful.
+positive	For the price, the book is excellent.
+negative	The course was poor.
+positive	Honestly, this movie is worth the money.
+positive	My friend and I thought the headphones was very good.
+positive	Honestly, this delivery is very good.
+negative	The headphones was poor.
+positive	The hotel room was impressive.
+negative	My friend and I thought the course was unreliable.
+positive	For the price, the app is a pleasure to use.
+negative	For the price, the bus service is a waste of money.
+negative	After a week, the hotel room still seems disappointing.
+negative	After a week, the bus service still seems very bad.
+negative	The laptop was a waste of money.
+positive	My friend and I thought the meal was excellent.
+positive	For the price, the headphones is really useful.
+negative	Honestly, this course is a waste of money.
+positive	My friend and I thought the camera was amazing.
+negative	After a week, the hotel room still seems uncomfortable.
+negative	Honestly, this headphones is unreliable.
+negative	The laptop was worse than I expected.
+negative	I found the camera uncomfortable.
+positive	After a week, the bus service still seems comfortable.
+negative	My friend and I thought the movie was worse than I expected.
+negative	After a week, the movie still seems unreliable.
+negative	After a week, the bus service still seems a pain to use.
+positive	Honestly, this movie is impressive.
+positive	After a week, the delivery still seems a pleasure to use.
+positive	For the price, the hotel room is reliable.
+negative	Honestly, this meal is worse than I expected.
+negative	After a week, the book still seems a pain to use.
+positive	I found the meal a pleasure to use.
+negative	For the price, the book is worse than I expected.
+positive	The camera was amazing.
+negative	I found the delivery disappointing.
+negative	The headphones was quite useless.
+negative	My friend and I thought the course was worse than I expected.
+positive	Honestly, this phone is very good.
+negative	For the price, the book is unreliable.
+negative	I found the bus service worse than I expected.
+negative	For the price, the headphones is unreliable.
+positive	After a week, the delivery still seems excellent.
+positive	I found the app impressive.
+negative	The headphones was very bad.
+negative	The bus service was very bad.
+negative	For the price, the course is worse than I expected.
+positive	Honestly, this phone is really useful.
+negative	For the price, the laptop is very bad.
+positive	My friend and I thought the phone was amazing.
+positive	My friend and I thought the bus service was reliable.
+positive	After a week, the app still seems impressive.
+positive	I found the bus service excellent.
+negative	I found the camera a pain to use.
+negative	For the price, the book is quite useless.
+positive	Honestly, this laptop is better than I expected.
+positive	Honestly, this bus service is worth the money.
+negative	Honestly, this delivery is worse than I expected.
+negative	After a week, the app still seems a pain to use.
+positive	After a week, the app still seems amazing.
+negative	I found the course terrible.
+positive	The phone was impressive.
+negative	My friend and I thought the headphones was worse than I expected.
+positive	My friend and I thought the bus service was better than I expected.
+negative	Honestly, this headphones is quite useless.
+negative	My friend and I thought the app was terrible.
+positive	After a week, the headphones still seems a pleasure to use.
+positive	The headphones was very good.
+negative	The app was a pain to use.
+negative	The hotel room was unreliable.
+negative	The phone was uncomfortable.
+negative	For the price, the bus service is terrible.
+positive	Honestly, this app is impressive.
+negative	Honestly, this app is terrible.
+negative	I found the delivery quite useless.
+positive	My friend and I thought the laptop was amazing.
+negative	For the price, the movie is a pain to use.
+positive	The hotel room was reliable.
+positive	After a week, the app still seems a pleasure to use.
+positive	For the price, the book is comfortable.
+positive	I found the camera worth the money.
+positive	The app was very good.
+negative	After a week, the hotel room still seems a waste of money.
+positive	I found the phone comfortable.
+positive	The bus service was really useful.
+negative	I found the hotel room a waste of money.
+positive	I found the headphones excellent.
+positive	My friend and I thought the bus service was worth the money.
+positive	My friend and I thought the headphones was excellent.
+negative	My friend and I thought the phone was very bad.
+negative	I found the headphones terrible.
+negative	For the price, the app is very bad.
+negative	Honestly, this book is terrible.
+negative	The app was poor.
+positive	I found the headphones very good.
+negative	After a week, the book still seems unreliable.
+negative	For the price, the meal is worse than I expected.
+positive	Honestly, this meal is worth the money.
+negative	My friend and I thought the app was a waste of money.
+positive	My friend and I thought the bus service was impressive.
+negative	The headphones was disappointing.
+negative	After a week, the laptop still seems unreliable.
+negative	My friend and I thought the laptop was very bad.
+positive	Honestly, this app is reliable.
+negative	The movie was worse than I expected.
+negative	I found the book worse than I expected.
+positive	The course was reliable.
+positive	Honestly, this course is better than I expected.
+negative	The phone was poor.
+positive	Honestly, this course is a pleasure to use.
+negative	Honestly, this phone is very bad.
+negative	The delivery was poor.
+negative	Honestly, this hotel room is disappointing.
+positive	After a week, the laptop still seems worth the money.
+positive	For the price, the delivery is really useful.
+negative	I found the delivery poor.
+negative	After a week, the bus service still seems terrible.
+positive	My friend and I thought the camera was impressive.
+positive	Honestly, this headphones is a pleasure to use.
+negative	The bus service was terrible.
+positive	Honestly, this course is very good.
+negative	The bus service was quite useless.
+positive	The laptop was really useful.
+positive	For the price, the meal is excellent.
+negative	For the price, the meal is very bad.
+negative	The laptop was poor.
+negative	My friend and I thought the camera was quite useless.
+positive	Honestly, this headphones is very good.
+negative	After a week, the meal still seems poor.
+positive	After a week, the hotel room still seems worth the money.
+positive	I found the movie very good.
+negative	After a week, the app still seems disappointing.
+positive	My friend and I thought the phone was really useful.
+positive	The delivery was very good.
+positive	The movie was really useful.
+negative	Honestly, this book is poor.
+positive	My friend and I thought the laptop was worth the money.
+positive	For the price, the headphones is worth the money.
+positive	For the price, the delivery is reliable.
+positive	After a week, the meal still seems amazing.
+positive	Honestly, this app is a pleasure to use.
+positive	My friend and I thought the app was better than I expected.
+positive	I found the delivery better than I expected.
+positive	My friend and I thought the course was really useful.
+positive	After a week, the delivery still seems very good.
+negative	The headphones was a pain to use.
+positive	For the price, the book is very good.
+negative	My friend and I thought the delivery was a pain to use.
+negative	I found the course a waste of money.
+negative	I found the bus service a pain to use.
+negative	Honestly, this movie is poor.
+positive	Honestly, this phone is impressive.
+negative	I found the phone terrible.
+positive	For the price, the laptop is amazing.
+negative	Honestly, this bus service is disappointing.
+negative	For the price, the camera is a waste of money.
+negative	The hotel room was poor.
+negative	I found the app a pain to use.
+negative	For the price, the camera is a pain to use.
+positive	The meal was better than I expected.
+positive	My friend and I thought the hotel room was really useful.
+positive	For the price, the delivery is impressive.
+positive	Honestly, this delivery is reliable.
+negative	Honestly, this movie is a waste of money.
+positive	I found the meal reliable.
+positive	The book was better than I expected.
+positive	My friend and I thought the camera was very good.
+negative	For the price, the camera is quite useless.
+negative	For the price, the camera is disappointing.
+positive	Honestly, this headphones is comfortable.
+negative	Honestly, this headphones is worse than I expected.
+positive	My friend and I thought the book was a pleasure to use.
+positive	My friend and I thought the meal was comfortable.
+positive	My friend and I thought the app was amazing.
+positive	The phone was really useful.
+positive	My friend and I thought the bus service was really useful.
+negative	My friend and I thought the hotel room was uncomfortable.
+negative	The meal was disappointing.
+negative	The phone was worse than I expected.
+positive	For the price, the book is really useful.
+negative	After a week, the camera still seems disappointing.
+positive	Honestly, this headphones is really useful.
+negative	For the price, the camera is very bad.
+positive	After a week, the course still seems amazing.
+positive	For the price, the laptop is impressive.
+negative	After a week, the delivery still seems terrible.
+negative	For the price, the course is unreliable.
+positive	Honestly, this laptop is reliable.
+negative	Honestly, this laptop is worse than I expected.
+positive	Honestly, this phone is comfortable.
+positive	The delivery was really useful.
+negative	My friend and I thought the hotel room was poor.
+negative	I found the movie disappointing.
+negative	The camera was worse than I expected.
+negative	Honestly, this course is terrible.
+negative	For the price, the phone is worse than I expected.
+negative	For the price, the headphones is quite useless.
+positive	The hotel room was worth the money.
+positive	Honestly, this course is excellent.
+negative	For the price, the headphones is poor.
+negative	The meal was a pain to use.
+negative	My friend and I thought the laptop was disappointing.
+negative	After a week, the phone still seems a waste of money.
+positive	I found the camera a pleasure to use.
+positive	I found the headphones better than I expected.
+positive	The course was a pleasure to use.
+positive	The movie was excellent.
+positive	I found the movie impressive.
+negative	After a week, the phone still seems quite useless.
+negative	For the price, the phone is terrible.
+positive	I found the phone very good.
+negative	My friend and I thought the headphones was unreliable.
+positive	Honestly, this camera is amazing.
+negative	My friend and I thought the app was unreliable.
+negative	The phone was disappointing.
+negative	The laptop was uncomfortable.
+positive	For the price, the course is really useful.
+positive	After a week, the movie still seems worth the money.
+positive	My friend and I thought the headphones was a pleasure to use.
+positive	For the price, the hotel room is comfortable.
+negative	The hotel room was terrible.
+positive	My friend and I thought the camera was worth the money.
+negative	For the price, the hotel room is unreliable.
+positive	The laptop was comfortable.
+positive	I found the course impressive.
+negative	After a week, the bus service still seems a waste of money.
+negative	The meal was very bad.
+positive	The phone was excellent.
+positive	After a week, the app still seems very good.
+positive	My friend and I thought the bus service was comfortable.
+positive	For the price, the delivery is better than I expected.
+positive	The meal was really useful.
+negative	My friend and I thought the meal was unreliable.
+negative	For the price, the movie is very bad.
+positive	I found the movie reliable.
+positive	I found the laptop excellent.
+negative	My friend and I thought the delivery was a waste of money.
+positive	The delivery was reliable.
+negative	After a week, the delivery still seems worse than I expected.
+negative	Honestly, this phone is uncomfortable.
+negative	For the price, the movie is poor.
+negative	I found the course worse than I expected.
+negative	I found the book disappointing.
+negative	Honestly, this headphones is terrible.
+positive	Honestly, this laptop is worth the money.
+positive	I found the laptop reliable.
+negative	After a week, the bus service still seems disappointing.
+positive	Honestly, this hotel room is a pleasure to use.
+positive	After a week, the bus service still seems better than I expected.
+negative	The book was very bad.
+positive	The meal was very good.
+positive	The delivery was amazing.
+negative	After a week, the headphones still seems poor.
+positive	My friend and I thought the app was reliable.
+positive	My friend and I thought the phone was comfortable.
+negative	I found the course a pain to use.
+positive	For the price, the phone is comfortable.
+negative	My friend and I thought the bus service was disappointing.
+positive	After a week, the phone still seems very good.
+positive	For the price, the meal is a pleasure to use.
+negative	Honestly, this laptop is disappointing.
+positive	I found the laptop comfortable.
+positive	I found the book better than I expected.
+negative	My friend and I thought the course was uncomfortable.
+negative	Honestly, this camera is quite useless.
+positive	For the price, the bus service is amazing.
+negative	For the price, the movie is unreliable.
+positive	The bus service was better than I expected.
+negative	For the price, the app is unreliable.
+negative	My friend and I thought the book was poor.
+negative	After a week, the bus service still seems poor.
+negative	My friend and I thought the hotel room was disappointing.
+negative	For the price, the delivery is worse than I expected.
+positive	The meal was excellent.
+negative	After a week, the book still seems uncomfortable.
+negative	For the price, the delivery is a pain to use.
+positive	My friend and I thought the course was reliable.
+positive	The course was amazing.
+negative	For the price, the laptop is a waste of money.
+negative	My friend and I thought the meal was uncomfortable.
+positive	The course was better than I expected.
+negative	The course was very bad.
+positive	For the price, the hotel room is impressive.
+positive	Honestly, this phone is excellent.
+negative	My friend and I thought the book was very bad.
+negative	The meal was unreliable.
+positive	The app was amazing.
+negative	I found the movie worse than I expected.
+negative	After a week, the movie still seems a pain to use.
+positive	Honestly, this meal is reliable.
+negative	After a week, the hotel room still seems worse than I expected.
+positive	My friend and I thought the hotel room was worth the money.
+negative	For the price, the phone is disappointing.
+positive	After a week, the course still seems worth the money.
+negative	For the price, the phone is poor.
+negative	The phone was unreliable.
+negative	Honestly, this book is a waste of money.
+negative	For the price, the app is disappointing.
+negative	After a week, the bus service still seems unreliable.
+positive	My friend and I thought the book was amazing.
+positive	Honestly, this laptop is amazing.
+negative	My friend and I thought the laptop was uncomfortable.
+positive	My friend and I thought the bus service was amazing.
+negative	My friend and I thought the headphones was quite useless.
+negative	For the price, the phone is a pain to use.
+positive	I found the book reliable.
+positive	My friend and I thought the delivery was comfortable.
+positive	I found the hotel room better than I expected.
+positive	Honestly, this bus service is very good.
+positive	My friend and I thought the delivery was better than I expected.
+positive	The headphones was amazing.
+positive	I found the movie better than I expected.
+negative	After a week, the phone still seems worse than I expected.
+positive	After a week, the hotel room still seems really useful.
+positive	For the price, the app is worth the money.
+positive	Honestly, this hotel room is comfortable.
+negative	My friend and I thought the bus service was worse than I expected.
+negative	Honestly, this course is quite useless.
+positive	After a week, the headphones still seems worth the money.
+positive	My friend and I thought the hotel room was comfortable.
+negative	After a week, the meal still seems a waste of money.
+negative	After a week, the meal still seems worse than I expected.
+negative	I found the delivery a waste of money.
+positive	After a week, the camera still seems better than I expected.
+negative	I found the course poor.
+positive	Honestly, this meal is very good.
+negative	For the price, the hotel room is quite useless.
+positive	After a week, the laptop still seems really useful.
+positive	I found the camera very good.
+positive	For the price, the movie is worth the money.
+positive	The movie was comfortable.
+negative	For the price, the course is terrible.
+positive	I found the hotel room reliable.
+negative	Honestly, this book is a pain to use.
+negative	Honestly, this delivery is unreliable.
+positive	Honestly, this laptop is impressive.
+negative	My friend and I thought the phone was disappointing.
+negative	My friend and I thought the movie was poor.
+positive	Honestly, this headphones is amazing.
+positive	After a week, the headphones still seems better than I expected.
+negative	Honestly, this headphones is uncomfortable.
+positive	For the price, the camera is worth the money.
+positive	My friend and I thought the course was impressive.
+negative	My friend and I thought the book was a pain to use.
+negative	For the price, the phone is a waste of money.
+positive	Honestly, this headphones is reliable.
+negative	I found the hotel room quite useless.
+negative	The camera was poor.
+positive	After a week, the delivery still seems better than I expected.
+positive	After a week, the bus service still seems excellent.
+negative	Honestly, this book is uncomfortable.
+positive	After a week, the laptop still seems reliable.
+positive	I found the delivery a pleasure to use.
+negative	My friend and I thought the camera was uncomfortable.
+positive	The app was reliable.
+positive	Honestly, this bus service is comfortable.
+positive	For the price, the laptop is very good.
+negative	The phone was quite useless.
+negative	Honestly, this camera is terrible.
+positive	Honestly, this hotel room is really useful.
+positive	My friend and I thought the book was better than I expected.
+negative	For the price, the course is uncomfortable.
+negative	Honestly, this camera is very bad.
+positive	Honestly, this delivery is a pleasure to use.
+positive	My friend and I thought the phone was better than I expected.
+negative	I found the book uncomfortable.
+positive	I found the course excellent.
+positive	After a week, the meal still seems a pleasure to use.
+positive	For the price, the book is amazing.
+negative	After a week, the phone still seems disappointing.
+positive	My friend and I thought the delivery was excellent.
+negative	I found the app poor.
+positive	My friend and I thought the app was really useful.
+positive	My friend and I thought the app was a pleasure to use.
+positive	After a week, the camera still seems comfortable.
+negative	Honestly, this laptop is a pain to use.
+positive	After a week, the book still seems reliable.
+negative	For the price, the hotel room is terrible.
+negative	After a week, the laptop still seems very bad.
+positive	My friend and I thought the hotel room was reliable.
+positive	The headphones was comfortable.
+positive	Honestly, this book is amazing.
+positive	For the price, the delivery is very good.
+positive	My friend and I thought the movie was very good.
+negative	After a week, the headphones still seems disappointing.
+positive	My friend and I thought the meal was a pleasure to use.
+negative	After a week, the phone still seems a pain to use.
+negative	Honestly, this meal is quite useless.
+negative	My friend and I thought the movie was very bad.
+positive	Honestly, this app is comfortable.
+negative	I found the app unreliable.
+positive	My friend and I thought the course was better than I expected.
+negative	After a week, the camera still seems worse than I expected.
+positive	I found the hotel room worth the money.
+negative	Honestly, this headphones is poor.
+negative	After a week, the app still seems poor.
+positive	For the price, the movie is reliable.
+negative	Honestly, this app is unreliable.
+negative	Honestly, this laptop is very bad.
+positive	The course was worth the money.
+positive	For the price, the hotel room is really useful.
+negative	The hotel room was disappointing.
+positive	For the price, the bus service is impressive.
+negative	My friend and I thought the camera was terrible.
+positive	For the price, the hotel room is a pleasure to use.
+negative	I found the laptop worse than I expected.
+positive	After a week, the camera still seems excellent.
+positive	I found the course a pleasure to use.
+positive	For the price, the delivery is amazing.
+negative	I found the bus service terrible.
+positive	Honestly, this delivery is impressive.
+positive	The camera was excellent.
+negative	I found the delivery terrible.
+positive	My friend and I thought the delivery was very good.
+negative	For the price, the headphones is a waste of money.
+negative	My friend and I thought the bus service was poor.
+negative	After a week, the app still seems a waste of money.
+negative	After a week, the meal still seems terrible.
+positive	The camera was better than I expected.
+positive	My friend and I thought the laptop was impressive.
+negative	After a week, the meal still seems a pain to use.
+positive	The app was comfortable.
+positive	For the price, the bus service is a pleasure to use.
+negative	Honestly, this phone is quite useless.
+positive	After a week, the headphones still seems comfortable.
+positive	For the price, the camera is reliable.
+negative	My friend and I thought the movie was unreliable.
+negative	Honestly, this book is worse than I expected.
+negative	The meal was terrible.
+positive	My friend and I thought the camera was excellent.
+positive	After a week, the delivery still seems reliable.
+negative	My friend and I thought the app was poor.
+positive	After a week, the book still seems impressive.
+positive	For the price, the headphones is comfortable.
+positive	For the price, the book is impressive.
+positive	For the price, the book is better than I expected.
+negative	I found the bus service a waste of money.
+negative	The app was very bad.
+positive	The delivery was comfortable.
+positive	My friend and I thought the book was really useful.
+positive	For the price, the app is impressive.
+negative	My friend and I thought the laptop was worse than I expected.
+positive	I found the camera impressive.
+negative	After a week, the movie still seems terrible.
+positive	The app was really useful.
+positive	Honestly, this camera is very good.
+positive	For the price, the hotel room is worth the money.
+negative	The phone was a waste of money.
+positive	Honestly, this meal is amazing.
+positive	Honestly, this camera is worth the money.
+positive	My friend and I thought the laptop was comfortable.
+positive	My friend and I thought the hotel room was better than I expected.
+negative	My friend and I thought the app was a pain to use.
+negative	For the price, the bus service is quite useless.
+negative	Honestly, this meal is poor.
+positive	Honestly, this delivery is really useful.
+negative	The bus service was worse than I expected.
+positive	After a week, the laptop still seems better than I expected.
+negative	After a week, the course still seems disappointing.
+positive	After a week, the meal still seems reliable.
+negative	I found the headphones uncomfortable.
+positive	The book was impressive.
+negative	I found the laptop unreliable.
+negative	Honestly, this meal is terrible.
+negative	For the price, the app is poor.
+positive	For the price, the course is very good.
+negative	For the price, the meal is poor.
+negative	After a week, the course still seems uncomfortable.
+positive	Honestly, this book is reliable.
+positive	I found the bus service really useful.
+positive	I found the laptop very good.
+positive	My friend and I thought the phone was excellent.
+negative	For the price, the hotel room is a pain to use.
+positive	I found the phone amazing.
+positive	Honestly, this delivery is worth the money.
+negative	Honestly, this course is worse than I expected.
+positive	I found the app really useful.
+positive	After a week, the bus service still seems a pleasure to use.
+negative	After a week, the delivery still seems unreliable.
+positive	The phone was reliable.
+negative	I found the phone uncomfortable.
+negative	Honestly, this bus service is very bad.
+positive	My friend and I thought the book was reliable.
+positive	The course was excellent.
+negative	The book was uncomfortable.
+positive	I found the phone worth the money.
+negative	The course was disappointing.
+positive	The phone was very good.
+negative	Honestly, this bus service is a pain to use.
+negative	I found the headphones very bad.
+negative	The headphones was uncomfortable.
+positive	After a week, the course still seems a pleasure to use.
+negative	Honestly, this movie is terrible.
+positive	Honestly, this hotel room is excellent.
+positive	I found the camera really useful.
+negative	Honestly, this phone is terrible.
+negative	For the price, the headphones is worse than I expected.
+positive	After a week, the meal still seems very good.
+positive	For the price, the movie is very good.
+positive	Honestly, this hotel room is very good.
+positive	Honestly, this movie is comfortable.
+negative	My friend and I thought the movie was quite useless.
+positive	The course was really useful.
+negative	For the price, the app is terrible.
+negative	Honestly, this movie is quite useless.
+negative	For the price, the headphones is terrible.
+positive	My friend and I thought the headphones was worth the money.
+negative	Honestly, this app is quite useless.
+negative	For the price, the app is a waste of money.
+negative	After a week, the course still seems unreliable.
+negative	For the price, the movie is disappointing.
+negative	The course was terrible.
+negative	My friend and I thought the laptop was quite useless.
+negative	For the price, the book is poor.
+positive	I found the phone a pleasure to use.
+positive	Honestly, this movie is better than I expected.
+positive	I found the meal worth the money.
+negative	I found the delivery unreliable.
+positive	The camera was very good.
+negative	The laptop was quite useless.
+positive	After a week, the app still seems better than I expected.
+negative	Honestly, this phone is worse than I expected.
+positive	I found the delivery impressive.
+positive	I found the book excellent.
+negative	I found the meal terrible.
+negative	After a week, the headphones still seems quite useless.
+positive	I found the hotel room excellent.
+negative	My friend and I thought the delivery was terrible.
+positive	Honestly, this course is worth the money.
+negative	Honestly, this laptop is quite useless.
+negative	The movie was unreliable.
+positive	Honestly, this book is impressive.
+negative	My friend and I thought the laptop was a waste of money.
+positive	Honestly, this movie is excellent.
+negative	My friend and I thought the course was quite useless.
+negative	After a week, the headphones still seems unreliable.
+negative	I found the course uncomfortable.
+negative	Honestly, this bus service is uncomfortable.
+negative	For the price, the course is quite useless.
+negative	For the price, the camera is uncomfortable.
+negative	My friend and I thought the book was disappointing.
+positive	The movie was impressive.
+positive	I found the phone reliable.
+negative	Honestly, this app is a waste of money.
+negative	My friend and I thought the course was a pain to use.
+negative	My friend and I thought the meal was poor.
+positive	The hotel room was comfortable.
+positive	I found the movie excellent.
+positive	For the price, the delivery is a pleasure to use.
+negative	For the price, the course is disappointing.
+positive	The app was excellent.
+positive	My friend and I thought the camera was better than I expected.
+positive	The laptop was a pleasure to use.
+negative	My friend and I thought the bus service was uncomfortable.
+negative	For the price, the book is a waste of money.
+negative	The camera was terrible.
+negative	After a week, the book still seems disappointing.
+negative	Honestly, this headphones is a pain to use.
+negative	After a week, the headphones still seems uncomfortable.
+positive	My friend and I thought the meal was impressive.
+positive	After a week, the course still seems impressive.
+positive	Honestly, this app is excellent.
+positive	I found the movie amazing.
+positive	I found the hotel room a pleasure to use.
+negative	For the price, the laptop is disappointing.
+positive	For the price, the delivery is comfortable.
+positive	I found the headphones reliable.
+negative	The app was uncomfortable.
+negative	Honestly, this course is poor.
+negative	Honestly, this course is a pain to use.
+negative	I found the laptop terrible.
+positive	Honestly, this headphones is impressive.
+negative	The laptop was unreliable.
+negative	I found the meal very bad.
+negative	My friend and I thought the hotel room was a waste of money.
+negative	Honestly, this hotel room is a pain to use.
+positive	After a week, the laptop still seems impressive.
+negative	Honestly, this phone is poor.
+positive	After a week, the phone still seems impressive.
+positive	For the price, the headphones is excellent.
+negative	My friend and I thought the headphones was a waste of money.
+positive	Honestly, this meal is better than I expected.
+negative	I found the hotel room a pain to use.
+positive	The bus service was worth the money.
+positive	I found the phone better than I expected.
+positive	My friend and I thought the movie was a pleasure to use.
+negative	After a week, the app still seems unreliable.
+negative	The hotel room was a pain to use.
+negative	After a week, the phone still seems unreliable.
+positive	Honestly, this book is worth the money.
+positive	For the price, the course is amazing.
+positive	After a week, the camera still seems impressive.
+negative	After a week, the phone still seems poor.
+negative	After a week, the book still seems poor.
+negative	I found the meal disappointing.
+positive	I found the headphones worth the money.
+positive	The laptop was excellent.
+positive	Honestly, this book is a pleasure to use.
+positive	Honestly, this camera is comfortable.
+positive	For the price, the course is reliable.
+negative	Honestly, this hotel room is unreliable.
+negative	For the price, the laptop is uncomfortable.
+positive	My friend and I thought the app was excellent.
+negative	For the price, the hotel room is very bad.
+negative	After a week, the delivery still seems a pain to use.
+negative	Honestly, this laptop is poor.
+negative	I found the phone a waste of money.
+negative	I found the course very bad.
+positive	I found the headphones a pleasure to use.
+negative	I found the meal uncomfortable.
+positive	Honestly, this app is amazing.
+negative	I found the camera very bad.
+positive	The laptop was worth the money.
+negative	My friend and I thought the camera was a pain to use.
+positive	My friend and I thought the meal was worth the money.
+negative	I found the camera disappointing.
+positive	After a week, the movie still seems reliable.
+negative	Honestly, this camera is a waste of money.
+positive	For the price, the meal is amazing.
+positive	Honestly, this hotel room is worth the money.
+negative	For the price, the app is quite useless.
+positive	I found the meal really useful.
+negative	After a week, the delivery still seems quite useless.
+positive	After a week, the course still seems reliable.
+positive	My friend and I thought the camera was comfortable.
+positive	For the price, the course is worth the money.
+positive	For the price, the hotel room is very good.
+negative	After a week, the camera still seems poor.
+positive	I found the laptop really useful.
+positive	For the price, the phone is a pleasure to use.
+negative	My friend and I thought the delivery was unreliable.
+negative	Honestly, this headphones is very bad.
+positive	The book was a pleasure to use.
+negative	I found the headphones worse than I expected.
+negative	For the price, the laptop is worse than I expected.
+negative	Honestly, this laptop is a waste of money.
+negative	Honestly, this laptop is unreliable.
+negative	I found the laptop quite useless.
+negative	My friend and I thought the delivery was quite useless.
+negative	I found the book unreliable.
+negative	For the price, the bus service is a pain to use.
